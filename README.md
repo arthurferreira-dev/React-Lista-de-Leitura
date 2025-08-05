@@ -1,2 +1,2 @@
-# React-Lista-de-Leitura
-projeto lista de leitura em react
+# React Lista de Leitura
+Projeto lista de leitura em React
